@@ -1,0 +1,65 @@
+.cart-page .cart-card,
+.cart-page .summary-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+
+.cart-page .product-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-page .qty-input {
+  width: 70px;
+}
+
+.btn-outline-secondary{
+  background-color: #000;
+  color: #fff;
+}
+
+.btn-primary{
+
+  background-color: #000;
+  color: #fff;
+
+}
+
+.btn-success{
+  background-color: #000;
+  color: #fff;
+}
+.cart-page .btn-custom {
+  min-width: 150px;
+}
+
+.cart-page table thead {
+  display: table-header-group;
+}
+
+@media (max-width: 768px) {
+  .cart-page table thead {
+    display: none;
+  }
+
+  .cart-page table tbody tr {
+    display: block;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .cart-page table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+  }
+
+  .cart-page table tbody td::before {
+    content: attr(data-label);
+    font-weight: bold;
+  }
+}
